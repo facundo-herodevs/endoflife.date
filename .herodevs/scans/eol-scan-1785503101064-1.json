@@ -1,0 +1,2971 @@
+{
+  "id": "21f50b61-d4ce-4c1d-88f7-ce5adf5b12b1",
+  "createdOn": "2026-07-31T13:05:25.119Z",
+  "metadata": {
+    "eolPackagesCount": 2,
+    "totalComponentsCount": 114,
+    "unknownComponentsCount": 57,
+    "totalUniqueComponentsCount": 114
+  },
+  "components": [
+    {
+      "purl": "pkg:npm/web-streams-polyfill@3.2.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "npm",
+        "eolReasons": [],
+        "releasedAt": "2022-04-07T20:29:00.636Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/actions/checkout@v5",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/tzinfo@2.0.6",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2023-01-28T20:27:53.927Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/concurrent-ruby@1.3.5"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:npm/fetch-blob@3.2.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "npm",
+        "eolReasons": [],
+        "releasedAt": "2022-07-06T17:45:31.179Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:npm/node-domexception@1.0.0",
+          "pkg:npm/web-streams-polyfill@3.2.1"
+        ],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:npm/node-domexception@1.0.0",
+      "metadata": {
+        "eolAt": "2025-04-19T13:27:35.000Z",
+        "isEol": true,
+        "cveStats": [],
+        "ecosystem": "npm",
+        "eolReasons": [
+          "component.repo_archived",
+          "component.marked_deprecated",
+          "version.release_line_deprecated",
+          "version.marked_deprecated"
+        ],
+        "releasedAt": "2021-05-27T20:04:26.418Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": "2021-05-27T20:04:26.418Z",
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": [
+        {
+          "type": "nes_ready",
+          "action": {
+            "url": "https://herodevs.com/contact-nes",
+            "type": "contact"
+          },
+          "description": "Secured, supported, drop-in replacement"
+        }
+      ]
+    },
+    {
+      "purl": "pkg:npm/formdata-polyfill@4.0.10",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "npm",
+        "eolReasons": [],
+        "releasedAt": "2021-09-30T13:07:58.251Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:npm/fetch-blob@3.2.0"
+        ],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/concurrent-ruby@1.3.5",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [
+          {
+            "cveId": "CVE-2026-54906",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T20:47:41.000Z"
+          },
+          {
+            "cveId": "CVE-2026-54904",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T20:47:35.000Z"
+          },
+          {
+            "cveId": "CVE-2026-54905",
+            "cvssType": "CVSS_V4",
+            "cvssScore": "5.5",
+            "publishedAt": "2026-06-19T20:47:38.000Z"
+          }
+        ],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-01-15T21:35:44.564Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/i18n@1.14.7",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-01-19T22:49:28.777Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/concurrent-ruby@1.3.5"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/securerandom@0.4.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-12-16T05:43:29.935Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/addressable@2.8.7",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [
+          {
+            "cveId": "CVE-2026-35611",
+            "cvssType": "CVSS_V3",
+            "cvssScore": "7.5",
+            "publishedAt": "2026-04-08T00:05:27.000Z"
+          }
+        ],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-06-21T10:46:38.432Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/public_suffix@6.0.2"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/terminal-table@3.0.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2021-09-19T18:51:05.240Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/unicode-display_width@2.6.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/unicode-display_width@2.6.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-09-13T10:18:28.056Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [
+          {
+            "cveId": "CVE-2026-57235",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:36:42.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57236",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:35:58.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57234",
+            "cvssType": "CVSS_V3",
+            "cvssScore": "2.6",
+            "publishedAt": "2026-06-19T16:36:11.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57434",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:36:23.000Z"
+          },
+          {
+            "cveId": "GHSA-c4rq-3m3g-8wgx",
+            "cvssType": "CVSS_V3",
+            "cvssScore": "7.5",
+            "publishedAt": "2026-05-06T18:24:18.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57437",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:37:13.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57435",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:37:46.000Z"
+          },
+          {
+            "cveId": "GHSA-v2fc-qm4h-8hqv",
+            "cvssType": "CVSS_V3",
+            "cvssScore": "5.3",
+            "publishedAt": "2026-05-06T18:27:38.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57438",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:37:25.000Z"
+          },
+          {
+            "cveId": "CVE-2026-57436",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-06-19T16:36:59.000Z"
+          },
+          {
+            "cveId": "GHSA-wx95-c6cv-8532",
+            "cvssType": "CVSS_V3",
+            "cvssScore": "5.3",
+            "publishedAt": "2026-02-18T21:57:38.000Z"
+          }
+        ],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-07-21T02:32:18.464Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/mini_portile2@2.8.9",
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/base64@0.3.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-30T06:24:37.304Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/benchmark@0.4.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-30T06:33:26.902Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/bigdecimal@3.2.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-06-04T14:41:01.794Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/connection_pool@2.5.3",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-04-28T14:55:03.120Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/drb@2.2.3",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-21T06:39:51.045Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/logger@1.7.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-03-27T01:33:44.394Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/minitest@5.25.5",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-03-12T19:41:37.087Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/uri@1.0.3",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [
+          {
+            "cveId": "CVE-2025-61594",
+            "cvssType": "CVSS_V4",
+            "cvssScore": "7.5",
+            "publishedAt": "2025-12-30T21:07:14.000Z"
+          }
+        ],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-02-26T07:13:32.007Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/racc@1.8.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-07-30T07:12:16.757Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/csv@3.3.5",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-31T22:19:44.721Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/date@3.4.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-12-02T07:51:28.882Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/kramdown@2.5.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-11-18T16:41:37.511Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/rexml@3.4.2"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/kramdown-parser-gfm@1.1.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2019-05-29T13:06:41.611Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/kramdown@2.5.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/listen@3.9.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-02-24T20:26:57.620Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/rb-fsevent@0.11.2",
+          "pkg:gem/rb-inotify@0.11.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/rb-fsevent@0.11.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2022-08-29T15:16:41.618Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/mini_portile2@2.8.9",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-12T16:16:11.314Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ostruct@0.6.3",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-07-17T03:30:46.181Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/stringio@3.1.7",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-04-21T02:39:19.539Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/rake@13.3.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-30T06:04:35.358Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/actions/setup-node@v6",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-arm64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/public_suffix@6.0.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-04-30T12:58:07.647Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/activesupport@8.0.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [
+          {
+            "cveId": "CVE-2026-33176",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-03-23T21:15:16.000Z"
+          },
+          {
+            "cveId": "CVE-2026-33170",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-03-23T20:53:28.000Z"
+          },
+          {
+            "cveId": "CVE-2026-33169",
+            "cvssType": "CVSS_V4",
+            "cvssScore": null,
+            "publishedAt": "2026-03-23T20:52:40.000Z"
+          }
+        ],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-03-12T03:08:42.384Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/base64@0.3.0",
+          "pkg:gem/benchmark@0.4.1",
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/concurrent-ruby@1.3.5",
+          "pkg:gem/connection_pool@2.5.3",
+          "pkg:gem/drb@2.2.3",
+          "pkg:gem/i18n@1.14.7",
+          "pkg:gem/logger@1.7.0",
+          "pkg:gem/minitest@5.25.5",
+          "pkg:gem/securerandom@0.4.1",
+          "pkg:gem/tzinfo@2.0.6",
+          "pkg:gem/uri@1.0.3"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/json@2.12.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [
+          {
+            "cveId": "CVE-2026-54696",
+            "cvssType": "CVSS_V3",
+            "cvssScore": "3.7",
+            "publishedAt": "2026-07-23T19:48:08.000Z"
+          }
+        ],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-23T15:08:02.974Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/colorator@1.1.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2016-06-29T01:09:20.918Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/eventmachine@1.2.7",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2018-05-12T13:05:17.295Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/forwardable-extended@2.6.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2016-04-06T22:10:02.903Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/pathutil@0.16.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2018-10-30T13:35:16.279Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/forwardable-extended@2.6.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/http_parser.rb@0.8.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2021-09-01T09:02:20.036Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/em-websocket@0.5.3",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2021-11-11T05:04:02.478Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/eventmachine@1.2.7",
+          "pkg:gem/http_parser.rb@0.8.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/rouge@4.5.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-04-28T14:01:00.554Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/time@0.4.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-11-08T05:00:54.119Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/date@3.4.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/webrick@1.9.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-12-02T05:48:56.950Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/rexml@3.4.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-08-26T05:34:32.970Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-x86_64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ice_cube@0.17.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/rb-inotify@0.11.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2024-05-19T00:30:58.663Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/ffi"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/open-uri@0.5.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/stringio@3.1.7",
+          "pkg:gem/time@0.4.1",
+          "pkg:gem/uri@1.0.3"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:npm/netlify-plugin-submit-sitemap@0.4.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:npm/node-fetch@3.2.10"
+        ],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:npm/node-fetch@3.2.10",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "npm",
+        "eolReasons": [],
+        "releasedAt": "2022-07-31T08:02:25.368Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:npm/data-uri-to-buffer@4.0.0",
+          "pkg:npm/fetch-blob@3.2.0",
+          "pkg:npm/formdata-polyfill@4.0.10"
+        ],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:npm/data-uri-to-buffer@4.0.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": true,
+        "cveStats": [],
+        "ecosystem": "npm",
+        "eolReasons": [
+          "version.stale_release_line"
+        ],
+        "releasedAt": "2021-09-27T10:11:39.112Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": {
+          "purl": "pkg:npm/data-uri-to-buffer@7.0.0",
+          "version": "7.0.0",
+          "releasedAt": "2026-03-11T16:58:27.424Z"
+        },
+        "currentMajorReleasedAt": "2021-09-27T10:11:39.112Z",
+        "daysBehindNextSupported": 1626,
+        "majorVersionsFromNextSupported": 3
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": true,
+        "prodDependency": false,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": [
+        {
+          "type": "nes_ready",
+          "action": {
+            "url": "https://herodevs.com/contact-nes",
+            "type": "contact"
+          },
+          "description": "Secured, supported, drop-in replacement"
+        },
+        {
+          "type": "version_update",
+          "action": {
+            "url": "https://www.npmjs.com/package/data-uri-to-buffer/v/7.0.0",
+            "type": "reference"
+          },
+          "target": {
+            "purl": "pkg:npm/data-uri-to-buffer@7.0.0",
+            "version": "7.0.0",
+            "releasedAt": "2026-03-11T16:58:27.424Z"
+          },
+          "description": "Upgrade to a supported release line"
+        }
+      ]
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-aarch64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-aarch64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-arm-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-arm-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-x86-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-x86-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-x86_64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/ffi@1.17.2-x86_64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/gemoji@4.1.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-05-29T18:18:30.141Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-aarch64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-aarch64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-arm64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-x86-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-x86-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-x86_64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-x86_64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/google-protobuf@4.31.1-x86_64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/bigdecimal@3.2.2",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/html-pipeline@2.14.3",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/activesupport@8.0.2",
+          "pkg:gem/nokogiri@1.18.9"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/icalendar@2.12.1",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/base64@0.3.0",
+          "pkg:gem/ice_cube@0.17.0",
+          "pkg:gem/logger@1.7.0",
+          "pkg:gem/ostruct@0.6.3"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll@4.4.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-01-29T12:47:41.230Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/addressable@2.8.7",
+          "pkg:gem/base64@0.3.0",
+          "pkg:gem/colorator@1.1.0",
+          "pkg:gem/csv@3.3.5",
+          "pkg:gem/em-websocket@0.5.3",
+          "pkg:gem/i18n@1.14.7",
+          "pkg:gem/jekyll-sass-converter@3.1.0",
+          "pkg:gem/jekyll-watch@2.2.1",
+          "pkg:gem/json@2.12.2",
+          "pkg:gem/kramdown-parser-gfm@1.1.0",
+          "pkg:gem/kramdown@2.5.1",
+          "pkg:gem/liquid@4.0.4",
+          "pkg:gem/mercenary@0.4.0",
+          "pkg:gem/pathutil@0.16.2",
+          "pkg:gem/rouge@4.5.2",
+          "pkg:gem/safe_yaml@1.0.5",
+          "pkg:gem/terminal-table@3.0.2",
+          "pkg:gem/webrick@1.9.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-sass-converter@3.1.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-02-02T13:29:00.058Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/sass-embedded@1.89.2"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-watch@2.2.1",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2019-03-22T18:31:54.616Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/listen@3.9.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/liquid@4.0.4",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2023-01-11T15:53:03.494Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/mercenary@0.4.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2020-01-18T23:58:09.121Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/safe_yaml@1.0.5",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2019-02-22T19:10:49.376Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-feed@0.17.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2022-10-15T01:33:05.901Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/jekyll@4.4.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-include-cache@0.2.1",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/jekyll@4.4.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-last-modified-at@1.3.2",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/jekyll@4.4.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2025-06-09T21:06:38.189Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-seo-tag@2.8.0",
+      "metadata": {
+        "eolAt": null,
+        "isEol": false,
+        "cveStats": [],
+        "ecosystem": "gem",
+        "eolReasons": [],
+        "releasedAt": "2022-02-04T16:48:38.209Z",
+        "isNesPackage": false,
+        "unknownReason": null,
+        "unknownDeterminedAt": null,
+        "nextSupportedVersion": null,
+        "currentMajorReleasedAt": null,
+        "daysBehindNextSupported": null,
+        "majorVersionsFromNextSupported": null
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/jekyll@4.4.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jekyll-timeago@1.1.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/mini_i18n@1.0.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/mini_i18n@1.0.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/jemoji@0.13.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/gemoji@4.1.0",
+          "pkg:gem/html-pipeline@2.14.3",
+          "pkg:gem/jekyll@4.4.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/just-the-docs@0.10.1",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/jekyll-include-cache@0.2.1",
+          "pkg:gem/jekyll-seo-tag@2.8.0",
+          "pkg:gem/jekyll@4.4.1",
+          "pkg:gem/rake@13.3.0"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-aarch64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-aarch64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-arm-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-arm-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-arm64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-x86_64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-x86_64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/nokogiri@1.18.9-x86_64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/racc@1.8.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/packageurl-ruby@0.2.0",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-aarch64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-aarch64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-arm-linux-gnueabihf",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-arm-linux-musleabihf",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-arm64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-x86_64-darwin",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-x86_64-linux-gnu",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/sass-embedded@1.89.2-x86_64-linux-musl",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [
+          "pkg:gem/google-protobuf@4.31.1"
+        ],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:gem/tzinfo-data",
+      "metadata": {
+        "unknownReason": "queued"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": null,
+        "prodDependency": null,
+        "directDependency": true,
+        "transitiveDependency": false
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/ruby/setup-ruby@d5126b9b3579e429dd52e51e68624dda2e05be25",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/dependabot/fetch-metadata@08eff52bf64351f401fb50d4972fa95b9f2c2d1b",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/stefanzweifel/git-auto-commit-action@28e16e81777b558cc906c8750092100bbb34c5e3",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    },
+    {
+      "purl": "pkg:github/github-actions-up-and-running/pr-comment@f1f8ab2bf00dce6880a369ce08758a60c61d6c0b",
+      "metadata": {
+        "unknownReason": "unsupported_ecosystem"
+      },
+      "dependencySummary": {
+        "dependencies": [],
+        "devDependency": false,
+        "prodDependency": true,
+        "directDependency": false,
+        "transitiveDependency": true
+      },
+      "nesRemediation": {
+        "remediations": []
+      },
+      "remediations": []
+    }
+  ],
+  "page": 1,
+  "totalRecords": 114
+}
